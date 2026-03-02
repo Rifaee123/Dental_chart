@@ -112,8 +112,9 @@ class _PatientDetailsPageState extends State<PatientDetailsPage> {
     return SectionBarNavigator(
       isVertical: true,
       tabsOnRight: true,
-      scrollDirection: Axis.vertical,
-      physics: const NeverScrollableScrollPhysics(),
+      isScrollable: true,
+      scrollDirection: Axis.horizontal,
+      physics: AlwaysScrollableScrollPhysics(),
       indicatorColor: AppColors.primary,
       backgroundColor: Colors.transparent,
       cardBackgroundColor: isDark ? const Color(0xFF1E293B) : Colors.white,
