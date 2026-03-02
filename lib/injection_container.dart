@@ -1,3 +1,4 @@
+import 'package:diagnosis_and_treatment/features/settings/settings_cubit.dart';
 import 'package:get_it/get_it.dart';
 import 'features/auth/data/data_sources/auth_remote_data_source.dart';
 import 'features/auth/data/repositories/auth_repository_impl.dart';
@@ -32,6 +33,8 @@ Future<void> init() async {
   sl.registerLazySingleton<PatientRemoteDataSource>(
     () => PatientRemoteDataSourceImpl(),
   );
+
+  sl.registerFactory(() => SettingsCubit());
 
   // Core
   // sl.registerLazySingleton(() => NetworkInfo(sl()));

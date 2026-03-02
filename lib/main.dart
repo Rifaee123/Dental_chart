@@ -1,3 +1,4 @@
+import 'package:diagnosis_and_treatment/features/settings/settings_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'injection_container.dart' as di;
@@ -24,6 +25,7 @@ class MyApp extends StatelessWidget {
       providers: [
         BlocProvider<AuthBloc>(create: (_) => di.sl<AuthBloc>()),
         BlocProvider<PatientBloc>(create: (_) => di.sl<PatientBloc>()),
+        BlocProvider<SettingsCubit>(create: (_) => di.sl<SettingsCubit>()),
       ],
       child: MaterialApp(
         title: 'DentsSoftware Dashboard',
